@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kolom Komentar</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.container{
+    max-width:650px;
+    margin:50px auto;
+    padding:20px;
+}
+
+.box{
+    background:#ffffff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+h2{
+    text-align:center;
+    color:#0f172a;
+    margin-bottom:5px;
+}
+
+p{
+    text-align:center;
+    color:#666;
+}
+
+input, textarea{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border:2px solid #ddd;
+    border-radius:12px;
+    font-size:16px;
+    box-sizing:border-box;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#2563eb;
+    outline:none;
+    box-shadow:0 0 10px rgba(37,99,235,.3);
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    font-size:17px;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+.info{
+    text-align:center;
+    margin-top:15px;
+    color:#777;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="box">
+
+<h2>💬 Tinggalkan Komentar</h2>
+<p>Kami senang mendengar pendapat Anda.</p>
+
+<form>
+<input type="text" placeholder="👤 Nama Anda" required>
+
+<input type="email" placeholder="📧 Email (Opsional)">
+
+<textarea rows="6" placeholder="✍️ Tulis komentar Anda di sini..." required></textarea>
+
+<button type="submit">🚀 Kirim Komentar</button>
+</form>
+
+<div class="info">
+⭐⭐⭐⭐⭐<br>
+Terima kasih telah berkunjung ke website kami.
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

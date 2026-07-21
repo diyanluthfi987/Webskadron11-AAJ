@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>KALKULATOR SEDERHANA</title>
+    <script> function tambah(){ 
+        a=eval(kal.a.value);
+         b=eval(kal.b.value);
+         c=a+b;
+          kal.hasil.value=c;}
+
+          function kurang(){ 
+        a=eval(kal.a.value);
+         b=eval(kal.b.value);
+         c=a-b;
+          kal.hasil.value=c;}
+
+           function kali(){ 
+        a=eval(kal.a.value);
+         b=eval(kal.b.value);
+         c=a*b;
+          kal.hasil.value=c;}
+
+            function bagi(){ 
+        a=eval(kal.a.value);
+         b=eval(kal.b.value);
+         c=a**b;
+          kal.hasil.value=c;}
+        </script>
+</head>
+<body>
+    <center>
+        <font size="5">kalkulator sederhana</font>
+        <hr size="5" color="red">
+        <form action="" name="kal">
+        <table border="1">
+        <tr>
+            <td>angka 1</td>
+            <td><input type="text" name="a"></td>
+        </tr>
+         <tr>
+          <td>angka 2</td>
+            <td><input type="text" name="b"></td>
+        </tr>
+        <tr>
+          <td>hasil</td>
+            <td><input type="text" name="hasil"></td>
+        </tr>
+        </table>
+        <hr size="2" color="blue">
+        <input type="button" value="+" onclick="tambah()">
+         <input type="button" value="-" onclick="kurang()">
+          <input type="button" value="x" onclick="kali()">
+          <input type="button" value="**" onclick="kali()">
+           <input type="button" value="clear">
+        </form>
+    </center>
+</body>
+</html>

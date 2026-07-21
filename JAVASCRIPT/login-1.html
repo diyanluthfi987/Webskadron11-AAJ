@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <!-- kerangka form -->
+    <h2>Login</h2>
+    <form id="loginForm" onsubmit="login()">
+        Username: <input type="text" id="username" name="username" required>    
+        <br><br>
+        Password: <input type="password" id="password" name="password" required>
+        <br><br>
+        <input type="submit" value="Login">
+        <input type="reset" value="Batal">  
+    </form>
+    
+    <!-- isi program form -->
+     <script>
+        function login(){
+            // mengambil nilai username dan password dari form
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+            let form = document.getElementById("loginForm");
+
+            //memeriksa apakah username dan password sesuai dengan yang ditentukan
+            if (user == "admin" && pass == "admin123"){
+                alert("Login Berhasil");
+                form.setAttribute("action",'rangka.html'); //redirect ke website yang di tampilkan
+            }
+            else {
+                alert("Login Gagal. Coba Lagi!");
+            }
+        }
+     </script>
+
+</body>
+</html>

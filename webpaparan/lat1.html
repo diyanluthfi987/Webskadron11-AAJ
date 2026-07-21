@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tampildepan</title>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        /* img {
+            width: 70px;
+            height: 80px;
+        } */
+
+        .a1 {
+            text-decoration: none;
+            font-weight: bold;
+            margin: 15px 0px;
+            font-size: 30px;
+            font-weight:bold;
+            font-family: Cooper Std Black;
+            color: black;
+        }
+
+        .a2 {
+            text-decoration: none;
+            font-weight: bold;
+            margin: 15px 0px;
+            font-size: 25px;
+            font-weight:bold;
+            font-family: Cooper Std Black;
+            color: black;
+            /* padding: 10px 10px;
+            background-color: black;
+            color: white;
+            border-radius: 10px;
+            margin: 0 5px; */
+        }
+        /* .a2:hover {
+            background-color: red;
+        } */
+
+        footer {
+            background-color:#b2bec3;
+            text-align: center;
+            padding: 5px;
+        }
+        header {
+            display: flex;
+            justify-content: center;
+            gap: 2px;
+            font-weight: 80px;
+            background-color:#b2bec3;
+            padding:20px;
+            /* background-image: url(lawangsewu.jpg);
+            background-repeat: no-repeat;
+            background-size: 1500px 200px; */
+            
+        }
+        nav{
+            background-color: #b2bec3;
+            padding: 5px;
+            text-align: right;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            /* border-radius: 8px; */
+        }
+        /* section{
+            display: flex;
+            margin: 8px 0;
+            height: 450px;
+        } */
+        /* article{
+            flex: 1;
+            padding: 10px;
+            background: paleturquoise;
+            margin-right: 10px;
+            border-radius: 8px;
+        } */
+        aside {
+            /* flex: 2; */
+            padding: 0;
+            margin: 0;
+            /* background: burlywood; */
+            background-image: url(lawangsewu.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            /* opacity: 0.5; */
+            /* transition: opacity 0.3 ease; */
+        }
+        /* aside:hover {
+            opacity: 1;
+        } */
+        
+        /* .img2 {
+            opacity: 0,5;
+        } */
+
+        h1 {
+            align-items: baseline;
+        }
+
+/* .footerimg {
+            body {
+    background:#f5f5f5;
+} */
+
+.sosmed{
+    width:100%;
+    background:tra;
+    padding:10px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+.sosmed a{
+    width:55px;
+    height:50px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    font-size:26px; 
+    text-decoration:none;
+    transition:.3s;
+}
+
+.sosmed a:hover{
+    transform:translateY(5px) scale(1.1);
+}
+
+.facebook{
+    background:#1877F2;
+}
+
+.instagram{
+    background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+}
+
+.youtube{
+    background:#FF0000;
+}
+
+
+.tiktok{
+    background:#111;
+}
+.ketik{
+    color: #080808;
+    /* font-size: 25px; */
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid #fff; /* Kursor */
+    width: 0;
+    animation:
+        mengetik 6s steps(30, end) forwards,
+        kursor 0.7s step-end infinite;
+}
+
+@keyframes mengetik{
+    from{
+        width: 0;
+    }
+    to{
+        width: 65ch;
+    }
+}
+
+@keyframes kursor{
+    50%{
+        border-color: transparent;
+    }
+}
+        
+    </style>
+</head>
+<body>
+    <!-- <audio autoplay>
+    <source src="musik1.mpeg.mp3" type="audio/mpeg">
+</audio> -->
+<audio id="player" autoplay>
+        <source src="musik1.mpeg.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const player = document.getElementById("player");
+
+        // Daftar lagu
+        const playlist = [
+            "musik1.mp3",
+            "musik2.mp3"
+        ];
+
+        let index = 0;
+
+        // Saat lagu selesai, lanjut ke lagu berikutnya
+        player.addEventListener("ended", function () {
+            index++;
+
+            if (index < playlist.length) {
+                player.src = playlist[index];
+                player.play();
+            } else {
+                // Mulai lagi dari lagu pertama (opsional)
+                index = 1;
+                player.src = playlist[index];
+                player.play();
+            }
+        });
+    </script>
+    <header>
+        <!-- <img src="gambar/armed7.png"> -->
+         <div class="ketik">
+        <a class="a1" href="layarpertama.html" target="isi">LAWANG SEWU/PINTU SERIBU
+         </div>
+    </header>
+
+    <nav>
+        <a class="a2" href="home.html" target="isi">Sejarah</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a class="a2" href="profil copy.html" target="isi">Profil</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a class="a2" href="login.html" target="">Log Out</a> &nbsp;&nbsp;
+    </nav>
+
+        <aside>
+           <iframe 
+           src="layarpertama.html"
+           name="isi"
+           width="100%" height="420" 
+           frameborder="0">
+           </iframe>
+        </aside>
+
+    <footer>
+        <div class="sosmed">
+
+<a href="https://www.facebook.com/lawangsewusmg/#" class="facebook" target="_blank">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://www.instagram.com/wisata.lawangsewu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="instagram" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://youtu.be/OLWZWl5oGkw?si=gCcYVokxe1RRSLw8" class="youtube" target="_blank">
+<i class="fab fa-youtube"></i>
+</a>
+
+
+<a href="https://www.tiktok.com/@abidingpg/video/7587625286527880469?is_from_webapp=1&sender_device=pc" class="tiktok" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+</div>
+    </footer>    
+</body>
+</html>

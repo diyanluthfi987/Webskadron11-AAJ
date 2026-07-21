@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program Hadiah Belanja</title>
+</head>
+<body>
+
+<h2>Program Hadiah Belanja</h2>
+
+<script>
+let pelanggan = "Budi Santoso";
+let totalBelanja = 1500000;
+let keterangan = prompt("masukan total belanja:");
+let gambar = "";
+
+if (totalBelanja > 1000000){
+    keterangan = "Selamat " + pelanggan + ", Anda mendapatkan Hadiah!";
+    gambar = "hadiah.jpg";}
+    if else{keterangan = "Terima kasih " + pelanggan + ", sudah berbelanja.";
+    gambar = "belanja.jpg";}
+else{
+    keterangan = "Terima kasih " + pelanggan + ", sudah berbelanja.";
+    gambar = "belanja.jpg";
+}
+
+document.write("<h3>" + keterangan + "</h3>");
+document.write("<p>Total Belanja : Rp " + totalBelanja.toLocaleString("id-ID") + "</p>");
+document.write("<img src='../logo aaj.jpg" + gambar + "' width='50px' alt='Gambar'>");
+</script>
+
+</body>
+</html>

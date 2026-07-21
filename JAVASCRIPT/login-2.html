@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Login UI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",Arial,sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:1100px;
+    max-width:95%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.left{
+    flex:1;
+}
+
+.logo{
+    font-size:58px;
+    color:#2563eb;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.left h2{
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.left p{
+    color:#666;
+    font-size:18px;
+}
+
+.profile-area{
+    display:flex;
+    gap:20px;
+    margin-top:35px;
+}
+
+.profile{
+    width:180px;
+    background:#fff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    cursor:pointer;
+    transition:.3s;
+}
+
+.profile:hover{
+    transform:translateY(-5px);
+}
+
+.profile img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.profile h3{
+    text-align:center;
+    padding:15px;
+}
+
+.login-card{
+    width:390px;
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 12px 35px rgba(0,0,0,.15);
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.login-btn:hover{
+    background:#1d4ed8;
+}
+
+.create-btn{
+    margin-top:15px;
+    background:#16a34a;
+    color:white;
+}
+
+.create-btn:hover{
+    background:#15803d;
+}
+
+hr{
+    margin:25px 0;
+}
+
+a{
+    display:block;
+    text-align:center;
+    margin-top:12px;
+    color:#2563eb;
+    text-decoration:none;
+}
+
+#info{
+    margin-top:18px;
+    text-align:center;
+    font-weight:bold;
+}
+
+@media(max-width:850px){
+
+.container{
+    flex-direction:column;
+    text-align:center;
+}
+
+.profile-area{
+    justify-content:center;
+}
+
+.login-card{
+    width:100%;
+    max-width:400px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<div class="logo">Skadron 11/AAJ</div>
+
+<h2>Selamat Datang</h2>
+
+<p>Masuk ke akun Anda atau tambahkan akun baru.</p>
+
+<div class="profile-area">
+
+<div class="profile">
+<img src="../ProfilSkadron11/wiraamur.png">
+<h3>Pengguna</h3>
+</div>
+
+<div class="profile">
+<img src="../ProfilSkadron11/Dron-11.png">
+<h3>Tambah Akun</h3>
+</div>
+
+</div>
+
+</div>
+
+<div class="login-card">
+
+<input id="email" type="text" placeholder="Email atau Nomor Telepon">
+
+<input id="password" type="password" placeholder="Kata Sandi">
+
+<button class="login-btn" onclick="login()">Masuk</button>
+
+<a href="#">Lupa kata sandi?</a>
+
+<hr>
+
+<button class="create-btn">Buat Akun Baru</button>
+
+<div id="info"></div>
+
+</div>
+
+</div>
+
+<script>
+
+function login(){
+
+let email=document.getElementById("email").value;
+let pass=document.getElementById("password").value;
+let info=document.getElementById("info");
+
+if (user == "admin" && pass == "admin123"){
+                alert("Login Berhasil");
+                form.setAttribute("action",'rangka.html'); //redirect ke website yang di tampilkan
+            }
+            else {
+                alert("Login Gagal. Coba Lagi!")
+            }
+        }
+
+
+</script>
+
+</body>
+</html>

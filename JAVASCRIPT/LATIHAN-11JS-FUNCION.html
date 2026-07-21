@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganti Gambar</title>
+</head>
+<body>
+    <h2>GANTI GAMBAR HELICOPTER</h2>
+    pilih gambar:
+    <select id="pilihgambar" onchange="tampilgambar()">
+        <option value="bell">Bell-412</option>
+        <option value="apache">Apache</option>
+        <option value="Mobil">Mobil</option>
+        <option value="Motor">Motor</option>
+
+        </select>
+<br>
+<img src="bell.JPG" width="300" id="gambarPilih">
+
+<script>function tampilgambar(){
+    let pilihan= document.getElementById("pilihgambar").value;
+
+
+    // memilih gambar sesuai pilihan menu
+    switch(pilihan){
+        case "bell":
+            gambarPilih.src="bell.JPG";
+            break;
+       case "apache":
+            gambarPilih.src="apache.JPG";
+            break;
+       case "Mobil":
+            gambarPilih.src="Mobil.jpg";
+            break;
+       case "Motor":
+            gambarPilih.src="montor.jpg";
+            break;
+    }
+    
+}
+</script>
+    
+    
+</body>
+</html>

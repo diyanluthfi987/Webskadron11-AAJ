@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Konversi Kurs</title>
+
+    <script type="text/javascript">
+        function hitung() {
+            let a = form.nilai.value;
+            let b = form.kurs.value;
+            let c = a * b;
+            form.hasil.value = c;}
+    </script>
+</head>
+
+<body>
+
+<marquee onmouseover="this.stop()" onmouseout="this.start()">
+    Welcome To "KONVERSI KURS MATA UANG"
+</marquee>
+
+<div style="padding:10px; background:yellow; border:1px dotted red">
+
+<form id="form">
+
+    Nilai
+    <input type="text" name="nilai"/>
+
+    Kurs
+    <select name="kurs">
+         <option value="">--PILIH KURS--</option>
+        <option value="18.109">Dollar Amerika</option>
+        <option value="20.653">Euro</option>
+        <option value="2.675">Yuan</option>
+        <option value="4.454">Ringgit</option>
+         <option value="4943">Riyal</option>
+          <option value="4.840">SAR</option>
+           <option value="12.563">AUR</option>
+    </select>
+
+    <br><br>
+
+    Hasil
+    <input type="text" name="hasil" readonly>
+
+    <br><br>
+
+    <input type="button" value="Hitung" onclick="hitung()">
+    <input type="reset" value="Clear">
+
+</form>
+
+</div>
+
+</body>
+</html>

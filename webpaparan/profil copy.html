@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+.rangka{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:50vh;
+    padding:40px 8%;
+    gap:50px;
+    /* background-color: aquamarine; */
+}
+
+/* Paragraf */
+.content{
+    flex:1;
+}
+
+/* .content h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.content p{
+    font-size:20px;
+    line-height:30px;
+    font-family: Adobe Garamond Pro Bold;
+    text-align:justify;
+    margin-bottom:25px;
+} */
+
+/* Slider */
+.slider{
+    flex:1;
+    max-width:500px;
+    height:350px;
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    animation:fade 16s infinite;
+}
+
+/* Delay setiap gambar */
+.slide1{
+    animation-delay:0s;
+}
+
+.slide2{
+    animation-delay:4s;
+}
+
+.slide3{
+    animation-delay:8s;
+}
+
+.slide4{
+    animation-delay:12s;
+}
+
+/* Animasi Fade */
+@keyframes fade{
+
+    0%{
+        opacity:0;
+    }
+
+    8%{
+        opacity:1;
+    }
+
+    25%{
+        opacity:1;
+    }
+
+    33%{
+        opacity:0;
+    }
+
+    100%{
+        opacity:0;
+    }
+
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.rangka{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.slider{    
+    width:100%;
+}
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Cooper Std Black ;
+}
+li {
+    font-family: Adobe Garamond Pro Bold;
+    font-size: 20px;
+}
+p {
+    font-family: Adobe Garamond Pro Bold;
+    font-size: 20px;
+}
+    </style>
+</head>
+<body>
+    <section class="rangka">
+
+    <!-- Paragraf -->
+    <div class="content">
+        <h2>Tata letak</h2>
+        <p>Kompleks Lawang Sewu terdiri dari dua bangunan yaitu gedung A dan B</p>
+                <ul type="square">
+                    <li>Bangunan A menghadap bundaran Tugu Muda.</li>
+                    <li>Gedung B terletak di belakang gedung A, setinggi tiga lantai dengan dua lantai pertama terdiri dari perkantoran dan yang ketiga adalah loteng</li>
+                    <li>Di depan gedung berdiri <b>Tugu Muda</b> untuk memperingati <i><b>Pertempuran Lima Hari</i></b>.</li>
+                </ul>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider">
+        <img src="tata1.jpg" class="slide slide1" alt="">
+        <img src="tata2.jpg" class="slide slide2" alt="">
+        <img src="tata3.jpg" class="slide slide3" alt="">
+        <img src="tata4.jpg" class="slide slide4" alt="">
+    </div>
+</section>
+<hr>
+<section class="rangka">
+
+    <!-- Paragraf -->
+    <div class="content">
+        <h2>Legenda urban</h2>
+                <p class="tulis">Lawang Sewu dikenal sangat angker karena ruangan bawah tanahnya pernah dijadikan tempat penyiksaan oleh serdadu tentara Jepang. Banyak wisatawan memasuki ruangan itu semata-mata untuk melihat hantu. Di antara hantu yang dilaporkan menghuni tempat itu adalah seorang Noni Belanda yang melakukan bunuh diri di dalam serta penampakan <i>"hantu tanpa kepala"</i>.
+                </p>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider">
+        <img src="bawah1.jpg" class="slide slide1" alt="">
+        <img src="bawah2.JPG" class="slide slide2" alt="">
+        <img src="bawah3.JPG" class="slide slide3" alt="">
+        <img src="bawah4.jpg" class="slide slide4" alt="">
+    </div>
+</section>
+<hr>
+<section class="rangka">
+
+    <!-- Paragraf -->
+    <div class="content">
+        <h2>Etimologi</h2>
+                <p> Nama lawang sewu aslinya merupakan julukan gedung itu dalam bahasa Jawa yang berarti <b>"bangunan berpintu seribu"</b>. Desain bangunan ini memiliki banyak ruang, serta memiliki sekitar 1.000 jendela yang tinggi-tinggi dan besar-besar sehingga dikira sebagai <i>"pintu"</i>. Pintu-pintu di bangunan tersebut hanya berjumlah 928 buah.</p>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider">
+        <img src="lorong1.jpg" class="slide slide1" alt="">
+        <img src="lorong2.jpeg" class="slide slide2" alt="">
+        <img src="lorong3.jpg" class="slide slide3" alt="">
+        <img src="lorong4.jpeg" class="slide slide4" alt="">
+    </div>
+</section>
+</body>
+</html>
